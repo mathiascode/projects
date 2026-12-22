@@ -13,7 +13,9 @@ A few open source projects I spend my free time on.
 
 ### [Nicotine+](https://github.com/nicotine-plus/nicotine-plus) - Graphical client for the Soulseek P2P network
 
-Maintainer and developer. Popular Soulseek client that focuses on usability, quality of life features and low resource usage. Accomplishments include project stewardship, designing and implementing requested features, reverse engineering and implementing network protocols, numerous bug fixes, UX/UI improvements, performance optimizations, as well as long-term modernization of the codebase and infrastructure.
+Maintainer and developer. Popular Soulseek client that focuses on usability, quality of life features and low resource usage. The project is more than 20 years old.
+
+Accomplishments include project leadership/stewardship, designing and implementing features requested by users, numerous performance optimizations, UX/UI improvements and bug fixes, reverse engineering and documenting network protocols, as well as long-term modernization of the project (codebase, tooling, infrastructure, documentation, etc.).
 
 *2020 – present*
 
