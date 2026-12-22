@@ -31,7 +31,7 @@ Due to the lack of an accurate, up-to-date implementation of the Soulseek server
 
 Maintainer and developer. Popular audio metadata reader for Python with an easy-to-use API.
 
-Accomplishments include numerous fixes related to incorrectly reading metadata, support for new audio file formats and features, as well as tasteful improvements to the API. My goal is a reliable library that requires minimal effort to get metadata.
+My goal is a reliable library that requires minimal effort to get metadata. Accomplishments include numerous fixes related to incorrectly reading metadata, support for new audio file formats and features, as well as tasteful improvements to the API.
 
 *2021 – present*
 
