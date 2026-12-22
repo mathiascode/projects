@@ -21,7 +21,9 @@ Accomplishments include project leadership/stewardship, designing and implementi
 
 ### [Soulfind](https://github.com/soulfind-dev/soulfind) - Soulseek server implementation in D
 
-Maintainer and developer. Turned Soulfind into an open source reference implementation of the proprietary Soulseek server, building on previous experience reverse engineering and working with the Soulseek protocol in Nicotine+. Highly optimized and compact, designed to support hundreds of thousands of users.
+Maintainer and developer. Open source implementation of the central Soulseek server that manages accounts, social features and coordination between users.
+
+Due to the lack of an accurate, up-to-date implementation of the Soulseek server for local testing, I turned Soulfind into one. My previous experience working with the client-side protocol in Nicotine+ helped a lot. Soulfind is highly optimized and compact, works well for testing clients, and was designed to handle hundreds of thousands of connections.
 
 *2024 – present*
 
