@@ -29,7 +29,9 @@ Due to the lack of an accurate, up-to-date implementation of the Soulseek server
 
 ### [tinytag](https://github.com/tinytag/tinytag) - Python library for reading audio metadata
 
-Maintainer and developer. Popular audio metadata reader for Python with an easy-to-use API. Accomplishments include numerous fixes related to incorrectly reading metadata, support for new audio file formats and features, as well as improvements to the API, while maintaining high reliability and test coverage.
+Maintainer and developer. Popular audio metadata reader for Python with an easy-to-use API.
+
+Accomplishments include numerous fixes related to incorrectly reading metadata, support for new audio file formats and features, as well as tasteful improvements to the API. My goal is a reliable library that requires minimal effort to get metadata.
 
 *2021 – present*
 
